@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mundo Pet-Contatos</title>
+    <link rel="icon" type="image/x-icon" href="imagens/favicon.png">
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <header> 
+        <div class="container">
+            <a href="index.html">
+                <img src="imagens/img-logo.png" alt="logo mundo Pet"
+                 title="mundo Pet" width="200">
+            </a>
+            <nav id="menu-principal">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="sobre.html">Sobre</a></li>
+                    <li><a href="loja.html">Loja</a></li>
+                    <li><a href="contatos.html">Contatos</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main id="contato">
+        <div class="container">
+        
+            <h1>Contatos</h1>
+            <p>Olá! Se você tiver alguma duvida, sujestao ou desejar agendar um horario
+                para o seu amado pet, preencha o formulario abaixo e entraremos em contato
+                o mais breve possivel. Teremos o mair prazer em atende-lo!
+            </p>
+            <form action="">
+                <label for="nome">Nome:</label> <!-- Aqui nessa tag <label> o nome do quadrante a ser preenchido-->
+                <input type="text" name="nome" required id="nome"><!-- Aqui o quadrante que vai receber o texto-->
+                <label for="email">Email:</label>
+                <input type="email" name="email" required id="email">
+                <label for="telefone">Telefone:</label>
+                <input type="tel" name="telefone" required id="telefone">
+                <label for="assunto">Assunto:</label>
+                <input type="text" name="assunto" required id="assunto">
+                <label for="mensagem">Mensagem</label>
+                <textarea rows="5" name="mensagem" id="mensagem"></textarea>
+                <input type="submit" name="enviar" id="enviar">
+        
+                </form>
+        </div>
+        
+
+        <div id="mapa">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d12422.361959931377!2d-8.811369256579582!3d38.88761011900476!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1spt-PT!2spt!4v1770924424464!5m2!1spt-PT!2spt"
+             width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+
+    </main>
+
+    <footer>
+      <div class="container">
+          <p>Todos os direitos reservados &copy;</p>
+          <div id="midias-sociais">
+            <a href="https://www.instagram.com/" target="_blank">
+                <img src="imagens/icon-instagram.png" alt="midia social instagram mundo pet" width="35">
+            </a target=_blank>
+                <a href="https=://wa.me/351939928424" target="_blank">
+                    <img src="imagens/icon-whatsapp.png" alt="fale conosco no watsap mundo pet" width="35">
+            </a>
+          </div>
+      </div>
+    </footer>
+    
+</body>
+</html> 

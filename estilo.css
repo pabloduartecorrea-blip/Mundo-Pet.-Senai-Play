@@ -1,0 +1,319 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Nunito sans', sans-serif;
+}
+
+/*--------------- HEADER ---------------*/
+header {
+    background-color: #f8eab7;
+    width: 100%;
+    min-height: 40px;
+}
+header, section, footer{
+    padding: 30px;
+}
+
+.container{
+    width: 1280px;
+    margin: 0 auto;
+}
+#logo{
+    float: left;
+}
+/*---------------- MENU ---------------*/
+
+#menu-principal{
+    float: right;
+    margin-top: 20px;
+}
+
+#menu-principal ul li{
+    display: inline;
+    margin-right: 20px;
+}
+
+#menu-principal ul li a{
+    color: #554023;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 5px 10px;
+}
+
+#menu-principal ul li a:hover{
+    border-bottom: solid #554023 1px;
+    transition: all 0.3s ease;
+
+}
+/*--------------- TEXTO ---------------*/
+h1{
+    text-align: center;
+    color: #554023;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+/*--------------- FOOTER ---------------*/
+
+footer{
+    clear: both;
+    background-color: #e8a200;
+    width: 100%;
+    min-height: 40px;
+}
+
+footer p{
+    float: left;
+}
+
+#midias-sociais{
+    float: right;
+}
+#midias-sociais img:hover{
+    transform: rotate(15deg);
+    transition: all 0.3s;
+}
+#midias-sociais a{
+    text-decoration: none;
+}
+/*---------------BANNER-------------------*/
+#banner {
+    width: 100%;
+    height: 300px;
+    background-image: url("imagens/img-banner.jpg");
+    /*comentarios no caderno*/
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center 30%;
+
+}
+
+#banner h1 {
+    text-align: left;
+    width: 250px;
+    margin-top: 150px;
+}
+
+/*--------------SAIBA MAIS---------------*/
+#saiba-mais{
+    
+    background-color: #e8a200;
+    text-align: center;
+    padding: 60px 20px;
+    width: 101%;
+}
+#saiba-mais p{
+    max-width: 600px;
+    margin: 0 auto 20px auto;
+    font-size: 18px;
+}
+.botao{
+    display: inline-block;
+    padding: 10px 25px;
+    text-decoration: none;
+    border: solid 3px #2e210f;
+    border-radius: 20px;
+    font-weight: bold;
+    color: #2e210f;
+    transition: 0.3s;
+    
+}
+
+/*------------- DEPOIMENTOS ---------------*/
+.box-depoimento{
+    width: 600px;
+    height: 155px;
+    float: left;
+    padding: 20px 0;
+    margin: 20px;
+    box-shadow: 6px 6px 6px -5px;
+    
+}
+
+.box-depoimento p , .box-depoimento img{
+    float: left;
+    
+}
+
+.box-depoimento p{
+    width: 370px;
+    margin-right: 20px;
+}
+.box-depoimento p span{
+    font-weight: bold;
+}
+
+/*--------------- DICAS ---------------*/
+
+#dicas{
+    clear: both;
+}
+#box-dicas-imagem{
+    float: left;
+}
+#box-dicas-texto{
+    float: left;
+    margin-left: 20px;
+    margin-top: 60px;
+    width: 500px;
+}
+#box-dicas-texto ul{
+    list-style-position: inside;
+}/*O comando acima coloca os itens de lista
+ dentro do quadrante da caixa*/
+#box-dicas-texto li{
+    color: #2e210f;
+    line-height: 2em;
+}
+#box-dicas-texto h3{
+    color: #2e210f;
+    margin-top: 30px;
+}
+
+/*-------------- NEWSLETTER ---------------*/
+
+#newsletter{
+    clear: both;
+    width: 100%;
+    height: 200px;
+    background-color: #2e210f;
+}
+#newsletter h1{
+    color: #fff;
+}
+#newsletter form{
+    width: 700px;
+    margin: auto;
+}
+#campo{
+    width: 500px;
+    padding: 12px;
+    float: left;
+}
+
+#campo:focus{
+    outline: none;
+    border: 1px solid #e8a200;
+}
+#botao{
+    float: left;
+    background-color: #e8a200;
+    padding: 12px 30px;
+    color: #fff;
+    border: solid 2px #e8a200;
+    font-weight: bold;
+}
+#botao:hover{
+    background-color: #2e210f;
+    border: solid 2px #e8a200;
+    transition: all linear 0.2s;
+}
+/*-------------- SERVIÇOS (?) ---------------*/
+#servicos .container{
+    width: 630px;
+    
+    text-align: left;
+}
+
+.item-servico {
+    width: 200px;
+   
+    float: left;
+}
+
+.box-servico{
+    width: 300px;
+}
+
+
+/*-------------- PRODUTOS ---------------*/
+
+.item-produto{
+    width: 295px;
+    float: left;
+    background-color: #554023;
+    min-height: 350px;
+    margin: 10px;
+    border: solid 2px #554023;
+    border-top-left-radius: 25px;
+    border-top-right-radius: 25px;
+}
+.item-produto img{
+    width: 100%;
+}
+.item-produto p, .item-produto h3{
+    margin: 10px;
+}
+.item-produto h3{
+    color: #e8a200;
+    
+}
+.item-produto p{
+    color: #fff;
+    font-size: 14px;
+}
+.preco{
+    font-weight: bold;
+}
+
+/*--------------CONTATOS---------------*/
+#contato p{
+    width: 800px;
+    text-align: center;
+    margin: auto;
+    margin-bottom: 30px;
+}
+#contato form{
+    width: 550px;
+    margin: auto;
+}
+#contato form label, #contato form input{
+    display: block;
+    color: #2e210f;
+}
+#contato form input, #contato form textarea{
+    width: 90%;
+    padding: 5px;
+}
+#contato form label{
+    margin-top: 20px;
+    font-weight: bold;
+}
+#contato form #enviar{
+    width: 150px;
+    padding: 6px 30px;
+    font-weight: bold;
+    background-color: #e8a200;
+    color: #2e210f;
+    font-size: 18px;
+    border: solid 2px #2e210f;
+    float: right;
+    margin-right: 40px;
+    border-radius: 30px;
+    margin-top: 20px;
+    cursor: pointer;
+
+}
+#contato form #enviar:hover{
+    color: #e8a200;
+    background-color: #2e210f;
+    transform: all linear 0.3s;
+}
+
+/*--------------SOBRE---------------*/
+
+#sobre #texto{
+    width: 500px;
+    float: left;
+    margin-right: 20px;
+}
+#sobre p{
+    margin-top: 10px;
+}
+.marrom{
+    color:#2e210f;
+}
+.amarelo{
+    color:#e8a200 ;
+}
